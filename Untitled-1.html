@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Use Inter font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a; /* Dark background */
+            color: #e0e0e0; /* Light text */
+        }
+        /* Style scrollbar (optional, for a more polished look) */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #2c2c2c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #555;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #777;
+        }
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Active nav link style */
+        .nav-link.active {
+            color: #4ade80; /* Example accent color (green) */
+            font-weight: 600;
+        }
+        /* Simple subtle chessboard background pattern */
+        .chessboard-bg {
+            background-image: linear-gradient(45deg, #2a2a2a 25%, transparent 25%),
+                              linear-gradient(-45deg, #2a2a2a 25%, transparent 25%),
+                              linear-gradient(45deg, transparent 75%, #2a2a2a 75%),
+                              linear-gradient(-45deg, transparent 75%, #2a2a2a 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+        }
+    </style>
+</head>
+<body class="bg-[#1a1a1a] text-gray-200">
+
+    <!-- Header/Navigation -->
+    <header class="bg-[#2c2c2c] shadow-md sticky top-0 z-50">
+        <nav class="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold text-white">
+                <a href="#home">Your Name</a>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="nav-link hover:text-green-400 transition duration-300 active">Home</a>
+                <a href="#about" class="nav-link hover:text-green-400 transition duration-300">About</a>
+                <a href="#skills" class="nav-link hover:text-green-400 transition duration-300">Skills</a>
+                <a href="#projects" class="nav-link hover:text-green-400 transition duration-300">Projects</a>
+                <a href="#contact" class="nav-link hover:text-green-400 transition duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-300 focus:outline-none">
+                    <i class="fas fa-bars fa-lg"></i>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-[#2c2c2c]">
+            <a href="#home" class="block px-4 py-2 text-sm hover:bg-gray-700 hover:text-green-400">Home</a>
+            <a href="#about" class="block px-4 py-2 text-sm hover:bg-gray-700 hover:text-green-400">About</a>
+            <a href="#skills" class="block px-4 py-2 text-sm hover:bg-gray-700 hover:text-green-400">Skills</a>
+            <a href="#projects" class="block px-4 py-2 text-sm hover:bg-gray-700 hover:text-green-400">Projects</a>
+            <a href="#contact" class="block px-4 py-2 text-sm hover:bg-gray-700 hover:text-green-400">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center bg-[#1f1f1f] py-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-screen-xl mx-auto text-center">
+                <img src="C:\Users\manas\OneDrive\Desktop\utkarsh singh.jpg" alt="Your Name" class="w-36 h-36 rounded-full mx-auto mb-6 border-4 border-gray-600 shadow-lg">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4">Hi, My name is Utkarsh Singh</h1>
+                <p class="text-xl sm:text-2xl text-green-400 font-semibold mb-8">[ Software & Product Developer]</p>
+                <p class="max-w-2xl mx-auto text-lg text-gray-300 mb-10">
+                   
+                </p>
+                <a href="#projects" class="bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-8 rounded-lg transition duration-300 text-lg shadow-md">
+                    View My Work
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 bg-[#242424] chessboard-bg">
+            <div class="max-w-screen-lg mx-auto">
+                <h2 class="text-3xl font-bold text-center text-white mb-12 flex items-center justify-center">
+                    <i class="fas fa-chess-king text-green-400 mr-3"></i> About Me
+                </h2>
+                <div class="text-lg text-gray-300 space-y-4 leading-relaxed">
+                    <p>
+                        [I'm driven by the challenge of optimizing slow database queries" or "I love figuring out how to make a complex user journey feel simple and intuitive.
+                    </p>
+                    <p>
+                        Particularly fascinated by the intersection of AI and user interfaces, and how we can use large language models to create truly conversational, next-generation apps.]
+                    </p>
+                    <p>
+                       
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 bg-[#1f1f1f]">
+            <div class="max-w-screen-xl mx-auto">
+                <h2 class="text-3xl font-bold text-center text-white mb-12 flex items-center justify-center">
+                    <i class="fas fa-chess-knight text-green-400 mr-3"></i> My Skills
+                </h2>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 text-center">
+                    <!-- Replace with your actual skills -->
+                    <div class="bg-[#2c2c2c] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fab fa-html5 fa-3x text-green-400 mb-3"></i>
+                        <p class="font-semibold text-lg">HTML5</p>
+                    </div>
+                    <div class="bg-[#2c2c2c] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fab fa-css3-alt fa-3x text-green-400 mb-3"></i>
+                        <p class="font-semibold text-lg">CSS3</p>
+                    </div>
+                    <div class="bg-[#2c2c2c] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fab fa-js-square fa-3x text-green-400 mb-3"></i>
+                        <p class="font-semibold text-lg">Java Script</p>
+                    </div>
+                    <div class="bg-[#2c2c2c] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fab fa-java fa-3x text-green-400 mb-3"></i>
+                        <p class="font-semibold text-lg">Java</p>
+                    </div>
+                     <div class="bg-[#2c2c2c] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fab fa-python fa-3x text-green-400 mb-3"></i>
+                        <p class="font-semibold text-lg">Python</p>
+                    </div>
+                    <div class="bg-[#2c2c2c] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fas fa-database fa-3x text-green-400 mb-3"></i>
+                        <p class="font-semibold text-lg">SQL</p>
+                    </div>
+                    <div class="bg-[#2c2c2c] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <i class="fab fa-git-alt fa-3x text-green-400 mb-3"></i>
+                        <p class="font-semibold text-lg">Git</p>
+                    </div>
+                   
+                    
+                    <!-- Add more skills as needed -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 bg-[#242424]">
+            <div class="max-w-screen-xl mx-auto">
+                <h2 class="text-3xl font-bold text-center text-white mb-12 flex items-center justify-center">
+                    <i class="fas fa-chess-rook text-green-400 mr-3"></i> Projects
+                </h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project Card 1 -->
+                    <div class="bg-[#2c2c2c] rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/600x400/333333/e0e0e0?text=Project+1" alt="Project 1 Screenshot" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white mb-2">[Bill Generating System]</h3>
+                            <p class="text-gray-400 mb-4 text-sm leading-relaxed">
+                                [	Developed a Bill Generating System using Core Java to automate invoice creation, calculate totals, apply taxes/discounts, and generate printable receipts. Implemented file handling, user input validation, and object-oriented principles for efficient billing management.]
+                            </p>
+                            <p class="text-xs text-gray-500 mb-4">Tech: [List key technologies, e.g., React, Node.js, MongoDB]</p>
+                            <div class="flex space-x-4">
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="text-green-400 hover:text-green-300 transition duration-300 text-sm font-medium">
+                                    <i class="fas fa-link mr-1"></i> Live Demo
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="text-green-400 hover:text-green-300 transition duration-300 text-sm font-medium">
+                                    <i class="fab fa-github mr-1"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="bg-[#2c2c2c] rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/600x400/333333/e0e0e0?text=Project+2" alt="Project 2 Screenshot" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white mb-2">[AI resume builder]</h3>
+                            <p class="text-gray-400 mb-4 text-sm leading-relaxed">
+                                [Uses AI to extract keywords from niche job descriptions, intelligently tailoring resumes for a perfect match.
+Automates resume building with professional templates, enabling users to create specialized, job-winning documents
+]
+                            </p>
+                             <p class="text-xs text-gray-500 mb-4">Tech: [List key technologies, e.g., Python, Django, PostgreSQL]</p>
+                            <div class="flex space-x-4">
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="text-green-400 hover:text-green-300 transition duration-300 text-sm font-medium">
+                                    <i class="fas fa-link mr-1"></i> Live Demo
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="text-green-400 hover:text-green-300 transition duration-300 text-sm font-medium">
+                                    <i class="fab fa-github mr-1"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 (Add more as needed) -->
+                    <div class="bg-[#2c2c2c] rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://placehold.co/600x400/333333/e0e0e0?text=Project+3" alt="Project 3 Screenshot" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white mb-2">[Event-Driven Email Notification Service]</h3>
+                             <p class="text-gray-400 mb-4 text-sm leading-relaxed">
+                                [Automates attendance tracking and parent notifications to eliminate manual work and boost administrative efficiency.
+
+Delivers automated parent alerts for early intervention, directly contributing to student success and retention.]
+                            </p>
+                             <p class="text-xs text-gray-500 mb-4">Tech: [List key technologies, e.g., HTML, CSS, JavaScript]</p>
+                            <div class="flex space-x-4">
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="text-green-400 hover:text-green-300 transition duration-300 text-sm font-medium">
+                                    <i class="fas fa-link mr-1"></i> Live Demo
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="text-green-400 hover:text-green-300 transition duration-300 text-sm font-medium">
+                                    <i class="fab fa-github mr-1"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-[#1f1f1f]">
+            <div class="max-w-screen-md mx-auto text-center">
+                <h2 class="text-3xl font-bold text-white mb-8 flex items-center justify-center">
+                    <i class="fas fa-chess-pawn text-green-400 mr-3"></i> Get In Touch
+                </h2>
+                <p class="text-lg text-gray-300 mb-8">
+                    Interested in working together or just want to chat? Feel free to reach out!
+                </p>
+                <a href="mailto:your.email@example.com" class="inline-block bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-8 rounded-lg transition duration-300 text-lg shadow-md mb-10">
+                    Say Hello
+                </a>
+                <!-- Social Links -->
+                <div class="flex justify-center space-x-6">
+                    <a href="[Your LinkedIn URL]" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-green-400 transition duration-300">
+                        <i class="fab fa-linkedin fa-2x"></i>
+                    </a>
+                    <a href="[Your GitHub URL]" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-green-400 transition duration-300">
+                        <i class="fab fa-github fa-2x"></i>
+                    </a>
+                    <a href="[Your Twitter URL or other relevant link]" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-green-400 transition duration-300">
+                        <i class="fab fa-twitter fa-2x"></i> <!-- Or another relevant icon -->
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#2c2c2c] text-center py-6 px-4 sm:px-6 lg:px-8">
+        <p class="text-sm text-gray-500">
+            &copy; 2025 [Your Name]. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script>
+        // Basic Mobile Menu Toggle
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Active Nav Link Highlighting on Scroll (Basic Implementation)
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach( section => {
+                const sectionTop = section.offsetTop;
+                // Add a small offset, adjust as needed
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - sectionHeight / 3)) {
+                    current = section.getAttribute('id');
+                }
+            })
+
+            navLinks.forEach( link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            })
+            // Ensure home is active when at the top
+             if (window.pageYOffset < window.innerHeight / 2) {
+                 navLinks.forEach( link => link.classList.remove('active'));
+                 document.querySelector('.nav-link[href="#home"]').classList.add('active');
+             }
+        });
+
+    </script>
+
+</body>
+</html>
